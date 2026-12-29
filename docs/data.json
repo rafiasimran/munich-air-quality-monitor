@@ -5,246 +5,16 @@
   "pm10": 45
  },
  "latest": {
-  "time": "2026-12-28T15:00",
-  "pm2_5": 2.1,
-  "pm10": 3.3,
-  "nitrogen_dioxide": 7.1,
-  "ozone": 56.0,
-  "temperature_2m": 8.3,
-  "relative_humidity_2m": 74.0,
-  "wind_speed_10m": 22.1
+  "time": "2026-12-29T14:00",
+  "pm2_5": 3.3,
+  "pm10": 5.9,
+  "nitrogen_dioxide": 6.5,
+  "ozone": 64.0,
+  "temperature_2m": 7.8,
+  "relative_humidity_2m": 68.0,
+  "wind_speed_10m": 14.8
  },
  "hourly": [
-  {
-   "time": "2026-12-21T16:00",
-   "pm2_5": 7.4,
-   "pm10": 10.4,
-   "nitrogen_dioxide": 38.1,
-   "ozone": 24.0,
-   "temperature_2m": 5.6,
-   "relative_humidity_2m": 88.0,
-   "wind_speed_10m": 5.8
-  },
-  {
-   "time": "2026-12-21T17:00",
-   "pm2_5": 9.8,
-   "pm10": 15.8,
-   "nitrogen_dioxide": 43.9,
-   "ozone": 17.0,
-   "temperature_2m": 5.2,
-   "relative_humidity_2m": 91.0,
-   "wind_speed_10m": 4.7
-  },
-  {
-   "time": "2026-12-21T18:00",
-   "pm2_5": 15.8,
-   "pm10": 20.7,
-   "nitrogen_dioxide": 45.9,
-   "ozone": 4.0,
-   "temperature_2m": 5.1,
-   "relative_humidity_2m": 92.0,
-   "wind_speed_10m": 4.8
-  },
-  {
-   "time": "2026-12-21T19:00",
-   "pm2_5": 20.0,
-   "pm10": 25.0,
-   "nitrogen_dioxide": 45.8,
-   "ozone": 2.0,
-   "temperature_2m": 5.1,
-   "relative_humidity_2m": 90.0,
-   "wind_speed_10m": 5.1
-  },
-  {
-   "time": "2026-12-21T20:00",
-   "pm2_5": 21.6,
-   "pm10": 27.7,
-   "nitrogen_dioxide": 44.4,
-   "ozone": 2.0,
-   "temperature_2m": 4.9,
-   "relative_humidity_2m": 89.0,
-   "wind_speed_10m": 5.4
-  },
-  {
-   "time": "2026-12-21T21:00",
-   "pm2_5": 20.7,
-   "pm10": 24.4,
-   "nitrogen_dioxide": 41.2,
-   "ozone": 2.0,
-   "temperature_2m": 4.8,
-   "relative_humidity_2m": 90.0,
-   "wind_speed_10m": 4.7
-  },
-  {
-   "time": "2026-12-21T22:00",
-   "pm2_5": 19.8,
-   "pm10": 21.3,
-   "nitrogen_dioxide": 37.3,
-   "ozone": 2.0,
-   "temperature_2m": 4.8,
-   "relative_humidity_2m": 87.0,
-   "wind_speed_10m": 5.8
-  },
-  {
-   "time": "2026-12-21T23:00",
-   "pm2_5": 15.5,
-   "pm10": 19.2,
-   "nitrogen_dioxide": 35.0,
-   "ozone": 3.0,
-   "temperature_2m": 4.5,
-   "relative_humidity_2m": 88.0,
-   "wind_speed_10m": 5.4
-  },
-  {
-   "time": "2026-12-22T00:00",
-   "pm2_5": 14.4,
-   "pm10": 17.5,
-   "nitrogen_dioxide": 31.9,
-   "ozone": 7.0,
-   "temperature_2m": 4.0,
-   "relative_humidity_2m": 91.0,
-   "wind_speed_10m": 3.0
-  },
-  {
-   "time": "2026-12-22T01:00",
-   "pm2_5": 14.3,
-   "pm10": 18.6,
-   "nitrogen_dioxide": 28.1,
-   "ozone": 10.0,
-   "temperature_2m": 3.4,
-   "relative_humidity_2m": 92.0,
-   "wind_speed_10m": 3.3
-  },
-  {
-   "time": "2026-12-22T02:00",
-   "pm2_5": 14.1,
-   "pm10": 16.5,
-   "nitrogen_dioxide": 26.6,
-   "ozone": 8.0,
-   "temperature_2m": 2.9,
-   "relative_humidity_2m": 94.0,
-   "wind_speed_10m": 2.9
-  },
-  {
-   "time": "2026-12-22T03:00",
-   "pm2_5": 14.0,
-   "pm10": 16.2,
-   "nitrogen_dioxide": 26.1,
-   "ozone": 7.0,
-   "temperature_2m": 2.2,
-   "relative_humidity_2m": 96.0,
-   "wind_speed_10m": 4.3
-  },
-  {
-   "time": "2026-12-22T04:00",
-   "pm2_5": 12.1,
-   "pm10": 13.1,
-   "nitrogen_dioxide": 26.3,
-   "ozone": 6.0,
-   "temperature_2m": 1.8,
-   "relative_humidity_2m": 94.0,
-   "wind_speed_10m": 4.1
-  },
-  {
-   "time": "2026-12-22T05:00",
-   "pm2_5": 10.5,
-   "pm10": 11.9,
-   "nitrogen_dioxide": 26.4,
-   "ozone": 9.0,
-   "temperature_2m": 1.2,
-   "relative_humidity_2m": 96.0,
-   "wind_speed_10m": 4.9
-  },
-  {
-   "time": "2026-12-22T06:00",
-   "pm2_5": 11.3,
-   "pm10": 13.0,
-   "nitrogen_dioxide": 24.8,
-   "ozone": 7.0,
-   "temperature_2m": 0.4,
-   "relative_humidity_2m": 97.0,
-   "wind_speed_10m": 6.4
-  },
-  {
-   "time": "2026-12-22T07:00",
-   "pm2_5": 13.1,
-   "pm10": 14.8,
-   "nitrogen_dioxide": 29.1,
-   "ozone": 5.0,
-   "temperature_2m": 0.5,
-   "relative_humidity_2m": 97.0,
-   "wind_speed_10m": 6.0
-  },
-  {
-   "time": "2026-12-22T08:00",
-   "pm2_5": 14.7,
-   "pm10": 16.5,
-   "nitrogen_dioxide": 34.6,
-   "ozone": 2.0,
-   "temperature_2m": 0.0,
-   "relative_humidity_2m": 98.0,
-   "wind_speed_10m": 6.2
-  },
-  {
-   "time": "2026-12-22T09:00",
-   "pm2_5": 15.2,
-   "pm10": 17.2,
-   "nitrogen_dioxide": 36.5,
-   "ozone": 3.0,
-   "temperature_2m": 0.0,
-   "relative_humidity_2m": 99.0,
-   "wind_speed_10m": 5.4
-  },
-  {
-   "time": "2026-12-22T10:00",
-   "pm2_5": 15.4,
-   "pm10": 17.8,
-   "nitrogen_dioxide": 32.8,
-   "ozone": 6.0,
-   "temperature_2m": 0.4,
-   "relative_humidity_2m": 98.0,
-   "wind_speed_10m": 4.4
-  },
-  {
-   "time": "2026-12-22T11:00",
-   "pm2_5": 16.4,
-   "pm10": 19.3,
-   "nitrogen_dioxide": 30.4,
-   "ozone": 12.0,
-   "temperature_2m": 1.0,
-   "relative_humidity_2m": 94.0,
-   "wind_speed_10m": 3.8
-  },
-  {
-   "time": "2026-12-22T12:00",
-   "pm2_5": 16.6,
-   "pm10": 20.1,
-   "nitrogen_dioxide": 27.6,
-   "ozone": 14.0,
-   "temperature_2m": 1.2,
-   "relative_humidity_2m": 95.0,
-   "wind_speed_10m": 5.2
-  },
-  {
-   "time": "2026-12-22T13:00",
-   "pm2_5": 15.6,
-   "pm10": 19.3,
-   "nitrogen_dioxide": 26.4,
-   "ozone": 16.0,
-   "temperature_2m": 1.4,
-   "relative_humidity_2m": 97.0,
-   "wind_speed_10m": 4.9
-  },
-  {
-   "time": "2026-12-22T14:00",
-   "pm2_5": 15.9,
-   "pm10": 20.1,
-   "nitrogen_dioxide": 28.1,
-   "ozone": 13.0,
-   "temperature_2m": 1.8,
-   "relative_humidity_2m": 96.0,
-   "wind_speed_10m": 3.3
-  },
   {
    "time": "2026-12-22T15:00",
    "pm2_5": 17.7,
@@ -1691,22 +1461,242 @@
    "pm10": 3.3,
    "nitrogen_dioxide": 7.1,
    "ozone": 56.0,
-   "temperature_2m": 8.3,
-   "relative_humidity_2m": 74.0,
-   "wind_speed_10m": 22.1
+   "temperature_2m": 8.5,
+   "relative_humidity_2m": 72.0,
+   "wind_speed_10m": 22.2
+  },
+  {
+   "time": "2026-12-28T16:00",
+   "pm2_5": 2.5,
+   "pm10": 3.6,
+   "nitrogen_dioxide": 8.5,
+   "ozone": 52.0,
+   "temperature_2m": 8.1,
+   "relative_humidity_2m": 77.0,
+   "wind_speed_10m": 20.8
+  },
+  {
+   "time": "2026-12-28T17:00",
+   "pm2_5": 3.1,
+   "pm10": 4.2,
+   "nitrogen_dioxide": 10.0,
+   "ozone": 48.0,
+   "temperature_2m": 8.2,
+   "relative_humidity_2m": 78.0,
+   "wind_speed_10m": 19.2
+  },
+  {
+   "time": "2026-12-28T18:00",
+   "pm2_5": 3.8,
+   "pm10": 5.2,
+   "nitrogen_dioxide": 10.8,
+   "ozone": 46.0,
+   "temperature_2m": 7.7,
+   "relative_humidity_2m": 82.0,
+   "wind_speed_10m": 18.6
+  },
+  {
+   "time": "2026-12-28T19:00",
+   "pm2_5": 3.8,
+   "pm10": 5.2,
+   "nitrogen_dioxide": 10.2,
+   "ozone": 46.0,
+   "temperature_2m": 7.2,
+   "relative_humidity_2m": 86.0,
+   "wind_speed_10m": 14.0
+  },
+  {
+   "time": "2026-12-28T20:00",
+   "pm2_5": 3.4,
+   "pm10": 5.8,
+   "nitrogen_dioxide": 9.9,
+   "ozone": 45.0,
+   "temperature_2m": 7.0,
+   "relative_humidity_2m": 86.0,
+   "wind_speed_10m": 14.1
+  },
+  {
+   "time": "2026-12-28T21:00",
+   "pm2_5": 3.4,
+   "pm10": 6.1,
+   "nitrogen_dioxide": 9.1,
+   "ozone": 45.0,
+   "temperature_2m": 7.0,
+   "relative_humidity_2m": 88.0,
+   "wind_speed_10m": 17.3
+  },
+  {
+   "time": "2026-12-28T22:00",
+   "pm2_5": 3.8,
+   "pm10": 6.5,
+   "nitrogen_dioxide": 9.0,
+   "ozone": 47.0,
+   "temperature_2m": 7.1,
+   "relative_humidity_2m": 84.0,
+   "wind_speed_10m": 15.9
+  },
+  {
+   "time": "2026-12-28T23:00",
+   "pm2_5": 4.3,
+   "pm10": 7.0,
+   "nitrogen_dioxide": 8.3,
+   "ozone": 48.0,
+   "temperature_2m": 7.0,
+   "relative_humidity_2m": 82.0,
+   "wind_speed_10m": 15.5
+  },
+  {
+   "time": "2026-12-29T00:00",
+   "pm2_5": 4.3,
+   "pm10": 6.9,
+   "nitrogen_dioxide": 7.2,
+   "ozone": 50.0,
+   "temperature_2m": 6.6,
+   "relative_humidity_2m": 84.0,
+   "wind_speed_10m": 16.0
+  },
+  {
+   "time": "2026-12-29T01:00",
+   "pm2_5": 3.8,
+   "pm10": 6.4,
+   "nitrogen_dioxide": 5.9,
+   "ozone": 51.0,
+   "temperature_2m": 6.5,
+   "relative_humidity_2m": 85.0,
+   "wind_speed_10m": 15.0
+  },
+  {
+   "time": "2026-12-29T02:00",
+   "pm2_5": 3.9,
+   "pm10": 6.4,
+   "nitrogen_dioxide": 5.5,
+   "ozone": 53.0,
+   "temperature_2m": 6.4,
+   "relative_humidity_2m": 83.0,
+   "wind_speed_10m": 15.2
+  },
+  {
+   "time": "2026-12-29T03:00",
+   "pm2_5": 3.9,
+   "pm10": 6.1,
+   "nitrogen_dioxide": 5.0,
+   "ozone": 52.0,
+   "temperature_2m": 6.4,
+   "relative_humidity_2m": 84.0,
+   "wind_speed_10m": 15.3
+  },
+  {
+   "time": "2026-12-29T04:00",
+   "pm2_5": 3.9,
+   "pm10": 6.3,
+   "nitrogen_dioxide": 4.3,
+   "ozone": 57.0,
+   "temperature_2m": 6.1,
+   "relative_humidity_2m": 84.0,
+   "wind_speed_10m": 13.9
+  },
+  {
+   "time": "2026-12-29T05:00",
+   "pm2_5": 3.8,
+   "pm10": 6.5,
+   "nitrogen_dioxide": 4.5,
+   "ozone": 58.0,
+   "temperature_2m": 6.0,
+   "relative_humidity_2m": 86.0,
+   "wind_speed_10m": 12.4
+  },
+  {
+   "time": "2026-12-29T06:00",
+   "pm2_5": 4.1,
+   "pm10": 6.4,
+   "nitrogen_dioxide": 5.5,
+   "ozone": 52.0,
+   "temperature_2m": 6.0,
+   "relative_humidity_2m": 85.0,
+   "wind_speed_10m": 12.8
+  },
+  {
+   "time": "2026-12-29T07:00",
+   "pm2_5": 4.4,
+   "pm10": 6.6,
+   "nitrogen_dioxide": 8.2,
+   "ozone": 50.0,
+   "temperature_2m": 5.9,
+   "relative_humidity_2m": 83.0,
+   "wind_speed_10m": 12.9
+  },
+  {
+   "time": "2026-12-29T08:00",
+   "pm2_5": 4.8,
+   "pm10": 7.0,
+   "nitrogen_dioxide": 9.6,
+   "ozone": 52.0,
+   "temperature_2m": 5.8,
+   "relative_humidity_2m": 82.0,
+   "wind_speed_10m": 12.8
+  },
+  {
+   "time": "2026-12-29T09:00",
+   "pm2_5": 5.3,
+   "pm10": 8.1,
+   "nitrogen_dioxide": 10.5,
+   "ozone": 51.0,
+   "temperature_2m": 6.1,
+   "relative_humidity_2m": 82.0,
+   "wind_speed_10m": 13.7
+  },
+  {
+   "time": "2026-12-29T10:00",
+   "pm2_5": 4.7,
+   "pm10": 7.8,
+   "nitrogen_dioxide": 9.2,
+   "ozone": 58.0,
+   "temperature_2m": 6.5,
+   "relative_humidity_2m": 79.0,
+   "wind_speed_10m": 14.6
+  },
+  {
+   "time": "2026-12-29T11:00",
+   "pm2_5": 4.0,
+   "pm10": 6.8,
+   "nitrogen_dioxide": 7.3,
+   "ozone": 61.0,
+   "temperature_2m": 6.9,
+   "relative_humidity_2m": 73.0,
+   "wind_speed_10m": 14.9
+  },
+  {
+   "time": "2026-12-29T12:00",
+   "pm2_5": 3.8,
+   "pm10": 5.9,
+   "nitrogen_dioxide": 6.1,
+   "ozone": 67.0,
+   "temperature_2m": 7.5,
+   "relative_humidity_2m": 72.0,
+   "wind_speed_10m": 15.0
+  },
+  {
+   "time": "2026-12-29T13:00",
+   "pm2_5": 3.4,
+   "pm10": 6.0,
+   "nitrogen_dioxide": 5.8,
+   "ozone": 65.0,
+   "temperature_2m": 7.8,
+   "relative_humidity_2m": 68.0,
+   "wind_speed_10m": 15.6
+  },
+  {
+   "time": "2026-12-29T14:00",
+   "pm2_5": 3.3,
+   "pm10": 5.9,
+   "nitrogen_dioxide": 6.5,
+   "ozone": 64.0,
+   "temperature_2m": 7.8,
+   "relative_humidity_2m": 68.0,
+   "wind_speed_10m": 14.8
   }
  ],
  "daily": [
-  {
-   "day": "2026-12-15",
-   "pm2_5": 13.7,
-   "pm10": 19.7,
-   "nitrogen_dioxide": 26.9,
-   "temperature": 6.4,
-   "hours": 24,
-   "who_pm2_5_exceeded": false,
-   "who_pm10_exceeded": false
-  },
   {
    "day": "2026-12-16",
    "pm2_5": 27.7,
@@ -1829,16 +1819,32 @@
   },
   {
    "day": "2026-12-28",
-   "pm2_5": 2.4,
-   "pm10": 3.6,
-   "nitrogen_dioxide": 5.3,
-   "temperature": 6.0,
-   "hours": 16,
+   "pm2_5": 2.8,
+   "pm10": 4.3,
+   "nitrogen_dioxide": 6.7,
+   "temperature": 6.5,
+   "hours": 24,
+   "who_pm2_5_exceeded": false,
+   "who_pm10_exceeded": false
+  },
+  {
+   "day": "2026-12-29",
+   "pm2_5": 4.1,
+   "pm10": 6.6,
+   "nitrogen_dioxide": 6.7,
+   "temperature": 6.6,
+   "hours": 15,
    "who_pm2_5_exceeded": false,
    "who_pm10_exceeded": false
   }
  ],
  "runs": [
+  {
+   "run_at": "2026-12-29 13:28:28",
+   "rows_loaded": 39,
+   "issues": 0,
+   "pass_rate": 100.0
+  },
   {
    "run_at": "2026-12-28 14:09:18",
    "rows_loaded": 40,
@@ -2012,12 +2018,6 @@
    "rows_loaded": 40,
    "issues": 0,
    "pass_rate": 100.0
-  },
-  {
-   "run_at": "2026-11-28 14:08:56",
-   "rows_loaded": 40,
-   "issues": 0,
-   "pass_rate": 100.0
   }
  ],
  "issue_summary": [
@@ -2047,6 +2047,12 @@
   },
   {
    "check_name": "stuck_value",
+   "column_name": "DEBY039 pm2_5",
+   "severity": "warning",
+   "n": 1
+  },
+  {
+   "check_name": "stuck_value",
    "column_name": "nitrogen_dioxide",
    "severity": "warning",
    "n": 1
@@ -2065,14 +2071,14 @@
   }
  ],
  "conditions_now": {
-  "time": "2026-12-28T15:00",
+  "time": "2026-12-29T14:00",
   "labels": "clear",
   "visibility_risk": "low"
  },
  "condition_hours_7d": {
-  "clear": 106,
-  "low_visibility": 38,
-  "rain": 24,
+  "clear": 112,
+  "low_visibility": 30,
+  "rain": 26,
   "haze_risk": 12
  },
  "stations": [
@@ -2081,46 +2087,46 @@
    "name": "M\u00fcnchen/Lothstra\u00dfe",
    "type": "urban background",
    "latest": {
-    "time": "2026-12-28T13:00",
+    "time": "2026-12-29T12:00",
     "pm10": 2.0,
-    "pm2_5": 0.0,
-    "nitrogen_dioxide": 6.0,
-    "ozone": 60.0
+    "pm2_5": 1.0,
+    "nitrogen_dioxide": 8.0,
+    "ozone": 69.0
    },
    "vs_model": [
     {
      "field": "pm10",
-     "hours": 1692,
-     "model_mean": 16.2,
-     "station_mean": 15.5,
-     "bias": 0.7,
+     "hours": 1715,
+     "model_mean": 16.0,
+     "station_mean": 15.3,
+     "bias": 0.8,
      "mae": 8.1,
      "corr": 0.51
     },
     {
      "field": "pm2_5",
-     "hours": 1681,
-     "model_mean": 13.4,
-     "station_mean": 9.5,
+     "hours": 1704,
+     "model_mean": 13.3,
+     "station_mean": 9.4,
      "bias": 3.9,
      "mae": 5.7,
      "corr": 0.67
     },
     {
      "field": "nitrogen_dioxide",
-     "hours": 1690,
-     "model_mean": 21.7,
-     "station_mean": 18.7,
+     "hours": 1713,
+     "model_mean": 21.5,
+     "station_mean": 18.5,
      "bias": 3.0,
-     "mae": 7.1,
+     "mae": 7.0,
      "corr": 0.76
     },
     {
      "field": "ozone",
-     "hours": 1690,
-     "model_mean": 32.0,
-     "station_mean": 31.0,
-     "bias": 1.0,
+     "hours": 1713,
+     "model_mean": 32.2,
+     "station_mean": 31.4,
+     "bias": 0.8,
      "mae": 10.0,
      "corr": 0.78
     }
@@ -2131,39 +2137,39 @@
    "name": "M\u00fcnchen/Landshuter Allee",
    "type": "urban traffic",
    "latest": {
-    "time": "2026-12-28T13:00",
-    "pm10": 2.0,
-    "pm2_5": 1.0,
-    "nitrogen_dioxide": 15.0,
+    "time": "2026-12-29T12:00",
+    "pm10": 7.0,
+    "pm2_5": 4.0,
+    "nitrogen_dioxide": 30.0,
     "ozone": null
    },
    "vs_model": [
     {
      "field": "pm10",
-     "hours": 1595,
-     "model_mean": 16.5,
-     "station_mean": 17.7,
-     "bias": -1.2,
-     "mae": 6.7,
-     "corr": 0.63
+     "hours": 1618,
+     "model_mean": 16.3,
+     "station_mean": 17.5,
+     "bias": -1.1,
+     "mae": 6.6,
+     "corr": 0.64
     },
     {
      "field": "pm2_5",
-     "hours": 1692,
-     "model_mean": 13.4,
-     "station_mean": 10.0,
+     "hours": 1715,
+     "model_mean": 13.2,
+     "station_mean": 9.9,
      "bias": 3.3,
-     "mae": 5.5,
-     "corr": 0.68
+     "mae": 5.4,
+     "corr": 0.69
     },
     {
      "field": "nitrogen_dioxide",
-     "hours": 1690,
-     "model_mean": 21.7,
-     "station_mean": 27.7,
-     "bias": -6.0,
+     "hours": 1713,
+     "model_mean": 21.5,
+     "station_mean": 27.6,
+     "bias": -6.1,
      "mae": 11.2,
-     "corr": 0.5
+     "corr": 0.51
     }
    ]
   }
